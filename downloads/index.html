@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Download Kandro – Snap your meal, see what fits next</title>
+  <meta name="description" content="Take a photo of your meal. Kandro estimates the calories and shows 3 meals that fit the rest of your day. For iPhone. First meal free, then Kandro Pro.">
+  <meta name="theme-color" content="#F5F3EE">
+  <meta name="apple-itunes-app" content="app-id=6808622187">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="stylesheet" href="../downloads.css?v=20261230">
+  <link rel="canonical" href="https://getkandro.com/en/downloads/">
+  <link rel="alternate" hreflang="en" href="https://getkandro.com/en/downloads/">
+  <link rel="alternate" hreflang="de" href="https://getkandro.com/de/downloads/">
+  <link rel="alternate" hreflang="x-default" href="https://getkandro.com/downloads/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kandro">
+  <meta property="og:title" content="Download Kandro – Snap your meal, see what fits next">
+  <meta property="og:description" content="Take a photo of your meal. Kandro estimates the calories and shows 3 meals that fit the rest of your day. For iPhone. First meal free, then Kandro Pro.">
+  <meta property="og:url" content="https://getkandro.com/en/downloads/">
+  <meta property="og:image" content="https://getkandro.com/social.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function () {
+      var current = 'root';
+      var params = new URLSearchParams(location.search);
+      var asked = params.get('lang');
+      var valid = function (value) { return value === 'en' || value === 'de'; };
+      var stored;
+      try { stored = localStorage.getItem('kandro-lang'); } catch (e) {}
+      var wanted;
+      if (valid(asked)) {
+        wanted = asked;
+        try { localStorage.setItem('kandro-lang', wanted); } catch (e) {}
+      } else if (current !== 'root') { wanted = current; }
+      else if (valid(stored)) { wanted = stored; }
+      else {
+        var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        wanted = /^de(?:-|$)/i.test(first) ? 'de' : 'en';
+      }
+      if ((current === 'root' && wanted === 'en') || current === wanted) return;
+      location.replace('../' + wanted + '/downloads/' + location.search + location.hash);
+    })();
+  </script>
+  <script src="../downloads.js?v=20261230" defer></script>
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <a class="brand" href="../en/" aria-label="Kandro"><img src="../icon.svg" width="34" height="34" alt="">Kandro</a>
+    <a class="lang" href="../de/downloads/?lang=de" lang="de" hreflang="de" aria-label="Auf Deutsch wechseln">DE</a>
+  </header>
+  <main>
+    <h1>Snap your meal.<br>See what fits next.</h1>
+    <p class="lead">Kandro estimates the calories in your photo and shows 3 meals that fit the rest of your day.</p>
+
+    <p class="iphone-only" data-android hidden>Kandro is only available for iPhone right now.</p>
+    <div class="get" data-direct>
+      <a class="store-link" href="https://apps.apple.com/app/id6808622187" data-app-store><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.6 14.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1.1-2.1 0-4.1 1.3-5.2 3.2-2.2 3.8-.6 9.5 1.5 12.6 1.1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1 1.9 0 2.4 1 4.1 1 1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.3-1.3-3.3-5.3ZM16.5 5.8c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 2.9-.8 3.9-1.9Z"/></svg><span>Download on the App Store</span></a>
+      <p class="microcopy">For iPhone · First meal free, then Kandro Pro</p>
+    </div>
+
+    <section class="find" data-in-app hidden aria-labelledby="find-title">
+      <h2 id="find-title">Get Kandro in the App Store</h2>
+      <ol class="steps">
+        <li>Open the <strong>App Store</strong>.</li>
+        <li>Search for <strong>Kandro</strong>.
+          <span class="result"><img src="../assets/app-icon.webp" width="56" height="56" alt=""><span><b>Kandro: AI Calorie Counter</b><small>Food photo log &amp; meal ideas</small></span></span>
+        </li>
+        <li>Tap <strong>Get</strong>.</li>
+      </ol>
+      <button type="button" class="store-link" data-copy-name data-done="Copied. Open the App Store, tap Search and paste." data-fail="Just type Kandro into the App Store search.">Copy “Kandro” for the search</button>
+      <p class="microcopy" data-copy-status role="status" aria-live="polite">For iPhone · First meal free, then Kandro Pro</p>
+    </section>
+
+    <details class="help">
+      <summary data-in-app-label="Rather use the link?">App Store not opening?</summary>
+      <p>Some apps like TikTok can block links to the App Store. Then do this:</p>
+      <ol>
+        <li>Tap <strong>⋯</strong> in the top corner.</li>
+        <li>Choose <strong>Open in browser</strong>.</li>
+        <li>Tap the App Store button on this page again.</li>
+      </ol>
+      <p>Or search the App Store for <strong>Kandro</strong>.</p>
+      <p><a href="https://apps.apple.com/app/id6808622187">Try the App Store link</a></p>
+    </details>
+
+    <div class="qr"><img src="../assets/app-store-qr.svg" width="104" height="104" alt="QR code for Kandro in the App Store"><p>On a computer? Scan this with your iPhone camera.</p></div>
+
+    <section class="day" aria-labelledby="day-title">
+      <h2 id="day-title">An example day in Kandro</h2>
+      <article class="meal">
+        <img src="../assets/meal-photo.webp" width="864" height="518" alt="Bowl with grilled chicken, rice, broccoli and peppers, seen from above" decoding="async">
+        <div class="row"><p><small>You eat</small><b>Chicken rice bowl</b></p><p><b class="num">~632 kcal</b><small>49 g protein</small></p></div>
+      </article>
+      <article class="left"><div class="row"><p><small>Left for today</small><b class="big">1,040 kcal</b></p><p><small>45 g protein to go</small></p></div></article>
+      <article class="fits"><div class="row"><p><small>Fits now</small><b>Beef rice stir-fry</b></p><p><b class="num">~550 kcal</b><small>45 g protein · 20 min</small></p></div></article>
+      <p class="more">Plus two more ideas, for home, the supermarket or on the go.</p>
+    </section>
+
+    <ul class="facts">
+      <li>Log by photo, voice, text, barcode or search.</li>
+      <li>Calories are estimates. You can correct every ingredient and portion.</li>
+      <li>Your targets fit your goal: lose, build or maintain.</li>
+    </ul>
+
+    <div class="get" data-direct><a class="store-link" href="https://apps.apple.com/app/id6808622187" data-app-store><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.6 14.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1.1-2.1 0-4.1 1.3-5.2 3.2-2.2 3.8-.6 9.5 1.5 12.6 1.1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1 1.9 0 2.4 1 4.1 1 1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.3-1.3-3.3-5.3ZM16.5 5.8c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 2.9-.8 3.9-1.9Z"/></svg><span>Download on the App Store</span></a></div>
+    <p class="free-note"><strong>What it costs:</strong> one AI analysis and one saved meal are free. After that you need Kandro Pro, with 7 days free if you’re eligible. You see the price before you buy. Fair use: up to 60 AI analyses a day.</p>
+  </main>
+  <footer>
+    <nav aria-label="Legal and help">
+      <a href="../en/privacy/">Privacy</a><a href="../en/terms/">Terms</a><a href="../en/support/">Support</a><a href="../impressum/">Legal notice</a>
+    </nav>
+    <p>Kandro is a general wellness tool, not medical advice. For ages 16+.</p>
+  </footer>
+</div>
+<script>
+  // Keep campaign parameters when a visitor explicitly switches languages.
+  (function () {
+    var link = document.querySelector('.lang');
+    var target = new URL(link.href);
+    var params = new URLSearchParams(location.search);
+    params.set('lang', target.searchParams.get('lang'));
+    target.search = params.toString();
+    target.hash = location.hash;
+    link.href = target.href;
+  })();
+</script>
+</body>
+</html>

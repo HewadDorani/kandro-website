@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenquellen: Kandro</title>
+<meta name="description" content="Woher die Nährwerte in Kandro stammen und unter welcher Lizenz.">
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.svg">
+<meta name="theme-color" content="#F5F3EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kandro">
+<meta property="og:title" content="Datenquellen: Kandro">
+<meta property="og:description" content="Woher die Nährwerte in Kandro stammen und unter welcher Lizenz.">
+<meta property="og:url" content="https://getkandro.com/sources">
+<meta property="og:image" content="https://getkandro.com/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kandro">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://getkandro.com/sources">
+<link rel="alternate" hreflang="de" href="https://getkandro.com/sources">
+<link rel="alternate" hreflang="en" href="https://getkandro.com/en/sources">
+<link rel="alternate" hreflang="x-default" href="https://getkandro.com/sources">
+</head>
+<body>
+<header class="site"><div class="wrap wide"><a class="brand" href="../"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M 47.56 16.44 A 22 22 0 1 1 16.44 16.44" fill="none" stroke="#3F5233" stroke-linecap="round" stroke-width="6.5"/><circle cx="32" cy="7.5" r="4.8" fill="#BBDC8E"/></svg><span>Kandro</span></a><nav class="site"><a href="../support/">Support</a><a href="../privacy/">Datenschutz</a><a href="../terms/">Bedingungen</a><a href="../sources/">Datenquellen</a><a href="../impressum/">Impressum</a><a class="lang" href="../en/sources/" hreflang="en">English</a></nav></div></header>
+<main><div class="wrap">
+  <p class="eyebrow">Version 2.9 · Stand 8. November 2026</p>
+  <h1>Datenquellen</h1>
+  <p class="lead">Erfasste Zutaten zeigen ihre Nährwertquelle. Kandro trennt Datenbankwerte, KI-gestützte Zuordnung und eigene typische Planungsrichtwerte sichtbar voneinander.</p>
+
+  <h2>Deutsche Gerichte · Bundeslebensmittelschlüssel</h2>
+  <p>Für typische deutsche Gerichte verwendet Kandro geprüfte Referenzwerte aus dem Bundeslebensmittelschlüssel. Diese Werte werden nicht von der KI erzeugt, sondern sind Datenbank- und Durchschnittswerte. Die Zuordnung zum erkannten Gericht, die angenommene Zubereitung und die Skalierung auf die geschätzte Portion bleiben Schätzungen.</p>
+  <p>Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 – Deutsche Nährstoffdatenbank. Karlsruhe. DOI: 10.25826/Data20251217-134202-0</p>
+  <p>Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0). Die Daten wurden für die Verwendung in Kandro ausgewählt und auf Portionsgrößen umgerechnet; das Max Rubner-Institut hat Kandro weder geprüft noch unterstützt.</p>
+
+  <h2>Einzelne Zutaten · USDA FoodData Central</h2>
+  <p>Zutaten außerhalb der deutschen Gerichtereferenz werden gegen USDA FoodData Central des U.S. Department of Agriculture abgeglichen. Diese Daten stehen gemeinfrei zur Verfügung.</p>
+  <p>Die Zuordnung eines deutschen Lebensmittelnamens zu einem USDA-Eintrag ist eine Schätzung. Deshalb ist bei jeder Zutat sichtbar, woher der Wert kommt, und unsichere Treffer werden als zu prüfen markiert.</p>
+
+  <h2>Verpackte Produkte · Open Food Facts</h2>
+  <p>Barcodes werden bei Open Food Facts nachgeschlagen. Die Produktdatenbank steht unter der Open Database License (ODbL) und wird von Freiwilligen gepflegt.</p>
+  <p>Nährwerte verpackter Produkte stammen damit von den Herstellerangaben und können unvollständig oder veraltet sein. Prüfe den Wert im Zweifel auf der Verpackung.</p>
+
+  <h2>Kandro-Empfehlungskatalog</h2>
+  <p>Die drei nächsten Mahlzeiten stammen aus einem von Kandro kuratierten Katalog. Kalorien und Makros darin sind typische, plausible Planungsrichtwerte für die beschriebene Standardportion und keine Messwerte einer einzelnen Zubereitung. In der App sind sie als „Kandro-Katalog · typischer Richtwert“ gekennzeichnet.</p>
+  <p>Der Katalog wird deterministisch nach deinem verbleibenden Tagesrahmen, Kontext und deinen Präferenzen sortiert. Die KI erfindet keine Empfehlungskarten.</p>
+
+  <h2>So entsteht eine Foto-Schätzung</h2>
+  <p>Claude Sonnet 5.5 (Fotos) und GPT-4.1 mini (Beschreibungen) erkennen Lebensmittel und schätzen sichtbare Grammangaben. Kandro übernimmt Nährwerte nicht vom Modell, sondern ordnet die erkannten Begriffe Referenzen aus BLS oder USDA zu. Unsichere Zuordnungen, versteckte Kalorien und breite Portionsspannen werden markiert.</p>
+  <p>Vor dem Speichern zeigt Kandro jede Zutat, Grammangabe und Quelle zur Bestätigung. Du kannst Mengen verändern oder Zutaten abwählen. Diese Prüfung ist Teil jeder Foto- und Textanalyse.</p>
+
+  <h2>Bildmaterial</h2>
+  <p>Das Beispielfoto einer Mahlzeit stammt von Markus Winkler und wird unter der Unsplash-Lizenz verwendet. Es erscheint nur, solange du noch kein eigenes Foto aufgenommen hast.</p>
+
+  <h2>Was das für deine Zahlen bedeutet</h2>
+  <p>Alle Angaben in Kandro sind Schätzungen. Auch geprüfte Referenzwerte gelten für eine Standardzubereitung – Öl, Sauce und Portionsgröße schwanken in der Praxis erheblich. Deshalb kannst du jede Zutat und jede Portion vor dem Speichern korrigieren.</p>
+</div></main>
+<footer class="site"><div class="wrap wide"><span class="small">© 2026 Hewad Dorani · Essen</span><span class="small"><a href="../support/">Support</a> · <a href="../privacy/">Datenschutz</a> · <a href="../terms/">Bedingungen</a> · <a href="../sources/">Datenquellen</a> · <a href="../impressum/">Impressum</a></span></div></footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kandro laden – Essen fotografieren, wissen, was passt</title>
+  <meta name="description" content="Fotografiere dein Essen. Kandro schätzt die Kalorien und zeigt dir 3 Mahlzeiten, die zum Rest deines Tages passen. Für iPhone. Erste Mahlzeit gratis, dann Kandro Pro.">
+  <meta name="theme-color" content="#F5F3EE">
+  <meta name="apple-itunes-app" content="app-id=6808622187">
+  <link rel="icon" type="image/svg+xml" href="../../icon.svg">
+  <link rel="stylesheet" href="../../downloads.css?v=20261230">
+  <link rel="canonical" href="https://getkandro.com/de/downloads/">
+  <link rel="alternate" hreflang="en" href="https://getkandro.com/en/downloads/">
+  <link rel="alternate" hreflang="de" href="https://getkandro.com/de/downloads/">
+  <link rel="alternate" hreflang="x-default" href="https://getkandro.com/downloads/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kandro">
+  <meta property="og:title" content="Kandro laden – Essen fotografieren, wissen, was passt">
+  <meta property="og:description" content="Fotografiere dein Essen. Kandro schätzt die Kalorien und zeigt dir 3 Mahlzeiten, die zum Rest deines Tages passen. Für iPhone. Erste Mahlzeit gratis, dann Kandro Pro.">
+  <meta property="og:url" content="https://getkandro.com/de/downloads/">
+  <meta property="og:image" content="https://getkandro.com/social.png">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function () {
+      var current = 'de';
+      var params = new URLSearchParams(location.search);
+      var asked = params.get('lang');
+      var valid = function (value) { return value === 'en' || value === 'de'; };
+      var stored;
+      try { stored = localStorage.getItem('kandro-lang'); } catch (e) {}
+      var wanted;
+      if (valid(asked)) {
+        wanted = asked;
+        try { localStorage.setItem('kandro-lang', wanted); } catch (e) {}
+      } else if (current !== 'root') { wanted = current; }
+      else if (valid(stored)) { wanted = stored; }
+      else {
+        var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        wanted = /^de(?:-|$)/i.test(first) ? 'de' : 'en';
+      }
+      if ((current === 'root' && wanted === 'en') || current === wanted) return;
+      location.replace('../../' + wanted + '/downloads/' + location.search + location.hash);
+    })();
+  </script>
+  <script src="../../downloads.js?v=20261230" defer></script>
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <a class="brand" href="../../de/" aria-label="Kandro"><img src="../../icon.svg" width="34" height="34" alt="">Kandro</a>
+    <a class="lang" href="../../en/downloads/?lang=en" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
+  </header>
+  <main>
+    <h1>Essen fotografieren.<br>Wissen, was passt.</h1>
+    <p class="lead">Kandro schätzt die Kalorien auf deinem Foto und zeigt dir 3 Mahlzeiten, die zum Rest deines Tages passen.</p>
+
+    <p class="iphone-only" data-android hidden>Kandro gibt es im Moment nur für iPhone.</p>
+    <div class="get" data-direct>
+      <a class="store-link" href="https://apps.apple.com/app/id6808622187" data-app-store><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.6 14.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1.1-2.1 0-4.1 1.3-5.2 3.2-2.2 3.8-.6 9.5 1.5 12.6 1.1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1 1.9 0 2.4 1 4.1 1 1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.3-1.3-3.3-5.3ZM16.5 5.8c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 2.9-.8 3.9-1.9Z"/></svg><span>Im App Store laden</span></a>
+      <p class="microcopy">Für iPhone · Erste Mahlzeit gratis, dann Kandro Pro</p>
+    </div>
+
+    <section class="find" data-in-app hidden aria-labelledby="find-title">
+      <h2 id="find-title">So bekommst du Kandro</h2>
+      <ol class="steps">
+        <li>Öffne den <strong>App Store</strong>.</li>
+        <li>Suche nach <strong>Kandro</strong>.
+          <span class="result"><img src="../../assets/app-icon.webp" width="56" height="56" alt=""><span><b>Kandro: Kalorienzähler &amp; KI</b><small>Kalorien per Foto &amp; Essensplan</small></span></span>
+        </li>
+        <li>Tippe auf <strong>Laden</strong>.</li>
+      </ol>
+      <button type="button" class="store-link" data-copy-name data-done="Kopiert. Öffne den App Store, tippe auf Suchen und füge es ein." data-fail="Tippe einfach Kandro in die Suche im App Store ein.">„Kandro“ für die Suche kopieren</button>
+      <p class="microcopy" data-copy-status role="status" aria-live="polite">Für iPhone · Erste Mahlzeit gratis, dann Kandro Pro</p>
+    </section>
+
+    <details class="help">
+      <summary data-in-app-label="Lieber über den Link?">App Store öffnet sich nicht?</summary>
+      <p>Manche Apps wie TikTok können Links zum App Store blockieren. Dann geht es so:</p>
+      <ol>
+        <li>Tippe oben in der Ecke auf <strong>⋯</strong>.</li>
+        <li>Wähle <strong>Im Browser öffnen</strong>.</li>
+        <li>Tippe auf dieser Seite noch einmal auf den App-Store-Button.</li>
+      </ol>
+      <p>Oder suche im App Store nach <strong>Kandro</strong>.</p>
+      <p><a href="https://apps.apple.com/app/id6808622187">App-Store-Link ausprobieren</a></p>
+    </details>
+
+    <div class="qr"><img src="../../assets/app-store-qr.svg" width="104" height="104" alt="QR-Code zu Kandro im App Store"><p>Am Computer? Scanne den Code mit der iPhone-Kamera.</p></div>
+
+    <section class="day" aria-labelledby="day-title">
+      <h2 id="day-title">Ein Beispieltag in Kandro</h2>
+      <article class="meal">
+        <img src="../../assets/meal-photo.webp" width="864" height="518" alt="Schüssel mit gegrilltem Hähnchen, Reis, Brokkoli und Paprika von oben" decoding="async">
+        <div class="row"><p><small>Du isst</small><b>Hähnchen-Reis-Bowl</b></p><p><b class="num">~632 kcal</b><small>49 g Protein</small></p></div>
+      </article>
+      <article class="left"><div class="row"><p><small>Heute noch übrig</small><b class="big">1.040 kcal</b></p><p><small>45 g Protein fehlen</small></p></div></article>
+      <article class="fits"><div class="row"><p><small>Passt jetzt</small><b>Rind-Reis-Pfanne</b></p><p><b class="num">~550 kcal</b><small>45 g Protein · 20 Min.</small></p></div></article>
+      <p class="more">Dazu zwei weitere Ideen, für zuhause, aus dem Supermarkt oder unterwegs.</p>
+    </section>
+
+    <ul class="facts">
+      <li>Eintragen per Foto, Sprache, Text, Barcode oder Suche.</li>
+      <li>Kalorien sind Schätzungen. Du kannst jede Zutat und Portion korrigieren.</li>
+      <li>Deine Tagesziele passen zu deinem Ziel: abnehmen, aufbauen oder halten.</li>
+    </ul>
+
+    <div class="get" data-direct><a class="store-link" href="https://apps.apple.com/app/id6808622187" data-app-store><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M19.6 14.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1.1-2.1 0-4.1 1.3-5.2 3.2-2.2 3.8-.6 9.5 1.5 12.6 1.1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1 1.9 0 2.4 1 4.1 1 1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.3-1.3-3.3-5.3ZM16.5 5.8c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8 1-1.6 2.5-1.4 4 1.5.1 2.9-.8 3.9-1.9Z"/></svg><span>Im App Store laden</span></a></div>
+    <p class="free-note"><strong>Was es kostet:</strong> Eine KI-Analyse und eine gespeicherte Mahlzeit sind gratis. Danach brauchst du Kandro Pro, mit 7 Tagen gratis, falls du berechtigt bist. Den Preis siehst du vor dem Kauf. Faire Nutzung: bis zu 60 KI-Analysen pro Tag.</p>
+  </main>
+  <footer>
+    <nav aria-label="Rechtliches und Hilfe">
+      <a href="../../privacy/">Datenschutz</a><a href="../../terms/">Nutzungsbedingungen</a><a href="../../support/">Hilfe</a><a href="../../impressum/">Impressum</a>
+    </nav>
+    <p>Kandro ist ein allgemeines Wellness-Angebot, keine medizinische Beratung. Ab 16 Jahren.</p>
+  </footer>
+</div>
+<script>
+  // Keep campaign parameters when a visitor explicitly switches languages.
+  (function () {
+    var link = document.querySelector('.lang');
+    var target = new URL(link.href);
+    var params = new URLSearchParams(location.search);
+    params.set('lang', target.searchParams.get('lang'));
+    target.search = params.toString();
+    target.hash = location.hash;
+    link.href = target.href;
+  })();
+</script>
+</body>
+</html>
