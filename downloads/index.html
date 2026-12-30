@@ -40,10 +40,11 @@
         wanted = /^de(?:-|$)/i.test(first) ? 'de' : 'en';
       }
       if ((current === 'root' && wanted === 'en') || current === wanted) return;
+      window.kandroLeaving = true;
       location.replace('../' + wanted + '/downloads/' + location.search + location.hash);
     })();
   </script>
-  <script src="../downloads.js?v=20261230" defer></script>
+  <script src="../downloads.js?v=20261230b" defer></script>
 </head>
 <body>
 <div class="page">
